@@ -1,5 +1,5 @@
 <p align="center"> ୧‿̩͙ ˖︵ ꕀ⠀ ♱⠀ ꕀ ︵˖ ‿̩͙୨
 
-<p align="center"> <img width="500" height="262" alt="511814294f491fb7e99e768d0a7d7ee3" src="https://github.com/user-attachments/assets/31711c76-0a0f-4b2f-8ce5-9fe0bea22ed4" />
+<p align="center"> <img width="498" height="207" src="https://i.pinimg.com/originals/44/71/cb/4471cbc9a2819a54e0ec13abbc3d1b95.gif" />
 
 <p align="center"> my github is a wip srryy
